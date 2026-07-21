@@ -1,5 +1,12 @@
+
 # my-first-repo
 
-This is my first GitHub repository.
-<br>
-author-shreya
+This project demonstrates GitHub collaboration using Pull Requests.
+
+## Features
+- Git version control
+- Branch creation
+- Pull Request workflow
+
+## Author
+Disha Hambire
